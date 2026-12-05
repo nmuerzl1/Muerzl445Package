@@ -1,13 +1,16 @@
 ---
 title: "My Awesome Analysis"
 author: "Nicholas Muerzl"
-date: "Today"
-output: html_document
+date: "12/4/2026"
+output:
+  pdf_document: default
+  html_document: default
+  word_document: default
 ---
 
 This Rmarkdown file will make a graph of the weather data in flagstaff.
 
-  ```{r}
+  ```{r, error=TRUE}
   library(Muerzl445Package)   # load the package, which includes Flagstaff_Weather data frame.
   library(ggplot2)
   
@@ -15,6 +18,10 @@ This Rmarkdown file will make a graph of the weather data in flagstaff.
     geom_line(aes(y=TMAX), color="red")+
     geom_line(aes(y=SNOW), color="blue")+
     geom_line(aes(y=PRCP), color="green")
+    
+  FizzBuzz(15)
+  
+  FizzBuzz(-15)
   ```
   
-We see that the daily max temperature in Flagstaff varies quite a lot.
+Link to my GitHub repository: [https://github.com/nmuerzl1/Muerzl445Package]

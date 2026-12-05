@@ -12,11 +12,11 @@
 FizzBuzz <- function(n)
 {
   if(is.infinite(n)){
-    stop('Error Message')
+    stop('input must be a finite number')
   }
 
   if(n < 1){
-    stop('Error Message')
+    stop('input must be greater than 0')
   }
 
   output <- 1:n
